@@ -1,7 +1,5 @@
 # PDF Password Cracking Lab Using Networkwalks Tools
 
-## 1. Introduction
-
 This project demonstrates the process of recovering passwords from three password-protected PDF files using the online Networkwalks Hash Calculator and Networkwalks Password Cracker tools.
 
 The practical lab was performed on a Linux operating system using a web browser. The objective was to understand PDF hash extraction, password recovery, and verification of recovered passwords.
